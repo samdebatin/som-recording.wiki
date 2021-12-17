@@ -1,0 +1,1 @@
+Welcome to the som-recording wiki! This is (in theory) the online version of the manual that I have written. I wanted to avoid google docs because those permissions can get weird with viewing documents. Also I wanted to make a publicly editable version of the manual. 
